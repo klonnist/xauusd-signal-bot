@@ -712,3 +712,4 @@ timestamp_utc,candle_time,price,rsi,volume,volume_ma,atr,action,sl,tp,reason
 2026-12-13T07:22:57+00:00,2026-12-11 16:00:00-05:00,3743.7,52.4,2054.0,5372.65,20.625,HOLD,,,kosullar saglanmadi (RSI kesisimi / trend / hacim teyidi bir arada yok)
 2026-12-13T23:33:37+00:00,2026-12-13 18:00:00-05:00,3754.6,55.96,461.0,5183.95,20.044,HOLD,,,kosullar saglanmadi (RSI kesisimi / trend / hacim teyidi bir arada yok)
 2026-12-14T12:59:02+00:00,2026-12-14 07:00:00-05:00,3730.8,50.78,2771.0,3488.65,17.808,HOLD,,,kosullar saglanmadi (RSI kesisimi / trend / hacim teyidi bir arada yok)
+2026-12-15T10:37:51+00:00,2026-12-15 05:00:00-05:00,3726.3,56.34,1198.0,3649.5,14.866,HOLD,,,kosullar saglanmadi (RSI kesisimi / trend / hacim teyidi bir arada yok)
