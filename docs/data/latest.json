@@ -1,10 +1,10 @@
 {
-  "timestamp_utc": "2026-12-25T17:06:48+00:00",
+  "timestamp_utc": "2026-12-25T22:33:53+00:00",
   "candle_time": "2026-12-24 12:30:00-05:00",
   "price": 3644.8,
-  "rsi": 57.11,
+  "rsi": 57.1,
   "volume": 3777.0,
-  "volume_ma": 4299.4,
+  "volume_ma": 4299.5,
   "atr": 13.199,
   "action": "HOLD",
   "sl": null,
